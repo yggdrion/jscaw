@@ -15,7 +15,7 @@ napi-derive = "3"
 windows-core = "0.62"
 
 [dependencies.windows]
-version = "0.62"
+version = "0.101"
 features = [
     "Win32_Devices_FunctionDiscovery",
     "Win32_Foundation",
